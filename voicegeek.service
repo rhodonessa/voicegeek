@@ -1,0 +1,16 @@
+[Unit]
+Description=VoiceGeek Bot
+After=network.target
+
+[Service]
+Type=simple
+User=root
+Group=root
+WorkingDirectory=/etc/bots/voicegeek
+ExecStart=/opt/bots/voicegeek/venv/bin/python /etc/bots/voicegeek/voicecreate.py
+Restart=always
+RestartSec=5
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target

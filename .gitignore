@@ -1,0 +1,9 @@
+*.env
+!enviro.env.example
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+*.db
+.DS_Store
+*.swp
